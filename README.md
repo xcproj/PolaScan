@@ -64,4 +64,10 @@ It works with Polaroid 600, i-Type, SX-70 and Go, and Instax Mini, Square and Wi
 
 ---
 
-<sub>The photos are mine, so please don't use them elsewhere. The font is Allo by Josh Puckett. Licences for everything PolaScan is built with are in the download. Polaroid and Instax are trademarks of their owners, and PolaScan has nothing to do with them.</sub>
+## Licence
+
+PolaScan is under the [MIT licence](LICENSE), so you can use it, change it and share it.
+
+That doesn't include the photos. The Polaroids in the demo and in these pictures are mine and [aren't covered by the licence](images/LICENSE.md), so please don't use them elsewhere.
+
+<sub>The font is Allo by Josh Puckett. Licences for everything PolaScan is built with are in the download. Polaroid and Instax are trademarks of their owners, and PolaScan has nothing to do with them.</sub>
