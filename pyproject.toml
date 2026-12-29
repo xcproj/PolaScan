@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polascan"
+description = "Scans a handful of Polaroids at once"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Nikola" }]
+requires-python = ">=3.10"
+dynamic = ["version"]
+dependencies = [
+    "numpy>=1.26",
+    "opencv-python>=4.9",
+    "PySide6>=6.7",
+    "tifffile>=2024.1",
+    "imagecodecs>=2024.1",
+    "Pillow>=10",
+    "pywin32>=306; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyflakes>=3", "pyinstaller>=6"]
+
+[project.urls]
+Homepage = "https://nikola.nyc/things/polascan"
+Source = "https://github.com/xcproj/polascan"
+
+[tool.setuptools.dynamic]
+version = { attr = "polascan.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["polascan*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: larger or higher-resolution cases"]

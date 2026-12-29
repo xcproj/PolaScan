@@ -1,0 +1,2 @@
+# Everything to run, test and build PolaScan. The list itself is in pyproject.toml.
+-e .[dev]

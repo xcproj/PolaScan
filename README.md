@@ -64,9 +64,23 @@ It works with Polaroid 600, i-Type, SX-70 and Go, and Instax Mini, Square and Wi
 
 ---
 
+## The code
+
+It's all here. You need [Python](https://www.python.org) 3.10 or newer.
+
+```powershell
+git clone https://github.com/xcproj/polascan
+cd polascan
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -e .
+.\.venv\Scripts\pythonw PolaScan.pyw
+```
+
+[How it works](docs/how-it-works.md) explains how Polaroids are found and cleaned, and [CONTRIBUTING.md](CONTRIBUTING.md) has the layout, the tests and the house rules.
+
 ## Licence
 
-PolaScan is under the [MIT licence](LICENSE), so you can use it, change it and share it.
+PolaScan is open source under the [MIT licence](LICENSE), so you can use it, change it and share it.
 
 That doesn't include the photos. The Polaroids in the demo and in these pictures are mine and [aren't covered by the licence](images/LICENSE.md), so please don't use them elsewhere.
 

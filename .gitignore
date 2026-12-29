@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# builds
+build/
+dist/
+
+# scans and experiments that stay on this computer
+probe_out/
+old/
+*.tif
+*.tiff
