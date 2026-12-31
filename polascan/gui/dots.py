@@ -1,6 +1,7 @@
 """The dot matrix: numbers, the empty canvas and the scanning light are all drawn from one grid of dots.
 
-The dots are drawn here rather than set in a font, so they stay crisp at any size and there is nothing to license.
+The numbers are omuo speck's (https://github.com/xcproj/omuo-speck), copied dot for dot from its glyphs.txt. They
+are drawn here rather than set in the font, so they stay crisp at any size.
 """
 
 from __future__ import annotations
@@ -13,19 +14,19 @@ from PySide6.QtWidgets import QSizePolicy, QWidget
 
 ROWS = 7
 
-# Each glyph is seven rows; "#" is a dot. Widths vary, so "1" and ":" don't leave holes.
+# omuo speck's own drawings: seven rows each, and "#" is a dot. If the font's numbers change, change these too.
 GLYPHS = {
     "0": (" ### ", "#   #", "#   #", "#   #", "#   #", "#   #", " ### "),
-    "1": (" # ", "## ", " # ", " # ", " # ", " # ", "###"),
+    "1": ("  #  ", " ##  ", "  #  ", "  #  ", "  #  ", "  #  ", " ### "),
     "2": (" ### ", "#   #", "    #", "   # ", "  #  ", " #   ", "#####"),
     "3": (" ### ", "#   #", "    #", "  ## ", "    #", "#   #", " ### "),
     "4": ("   # ", "  ## ", " # # ", "#  # ", "#####", "   # ", "   # "),
     "5": ("#####", "#    ", "#### ", "    #", "    #", "#   #", " ### "),
     "6": (" ### ", "#    ", "#    ", "#### ", "#   #", "#   #", " ### "),
-    "7": ("#####", "    #", "   # ", "   # ", "  #  ", "  #  ", "  #  "),
+    "7": ("#####", "    #", "   # ", "  #  ", "  #  ", "  #  ", "  #  "),
     "8": (" ### ", "#   #", "#   #", " ### ", "#   #", "#   #", " ### "),
     "9": (" ### ", "#   #", "#   #", " ####", "    #", "    #", " ### "),
-    ":": (" ", " ", "#", " ", "#", " ", " "),
+    ":": (" ", " ", "#", " ", " ", "#", " "),
     "/": ("    #", "    #", "   # ", "  #  ", " #   ", "#    ", "#    "),
     "-": ("   ", "   ", "   ", "###", "   ", "   ", "   "),
     " ": ("  ",) * ROWS,
