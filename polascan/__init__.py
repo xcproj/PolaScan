@@ -1,3 +1,3 @@
 """PolaScan scans a handful of Polaroids at once."""
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"

@@ -4,7 +4,7 @@
 
 **Scans a handful of Polaroids at once.** Free, for Windows.
 
-### [Download PolaScan 1.0.0](https://github.com/xcproj/polascan/releases/latest)
+### [Download PolaScan 1.0.1](https://github.com/xcproj/polascan/releases/latest)
 
 ![Polaroids passing under a light, crooked on one side and straight on the other](images/straighten.webp)
 
