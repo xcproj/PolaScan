@@ -22,7 +22,14 @@ it, with the demo scanner.
 | `polascan/gui/dots.py` | The dot numerals and the dot Polaroid. |
 | `polascan/gui/settings.py` | What is remembered between runs. |
 | `probe/scanner_probe.py` | Lists what a scanner can do and takes a test scan. |
-| `tools/` | Accuracy sweeps, the app icon and the README's pictures. |
+| `tools/` | Accuracy sweeps, the app icon, the README's pictures and packing a release. |
+| `licences/` | The licence texts that don't come with the libraries, and the README that goes with them. |
+
+## Making a release
+
+Change the version in `polascan/__init__.py` and the README, then run `.\build_exe.ps1`. It builds the app, adds the
+licences and leaves `dist\PolaScan-<version>-windows.zip` ready to upload. Try the app from that zip first:
+`PolaScan.exe --selftest <folder>` runs a demo scan and writes how it went to `selftest.txt`.
 
 ## House rules
 

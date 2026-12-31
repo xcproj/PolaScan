@@ -34,6 +34,10 @@ for a, name, console in ((gui, "PolaScan", False), (cli, "polascan-cli", True), 
     exes.append(EXE(pyz, a.scripts, [], exclude_binaries=True, name=name, console=console,
                     icon="assets/polascan.ico", upx=False))
 
+# Qt's on-screen keyboard: PyInstaller adds it, PolaScan never uses it, and unlike the rest of Qt here it is GPL only
+for a in (gui, cli, probe):
+    a.binaries = [b for b in a.binaries if "virtualkeyboard" not in b[0].lower()]
+
 coll = COLLECT(*exes,
                gui.binaries, gui.datas, cli.binaries, cli.datas, probe.binaries, probe.datas,
                name="PolaScan", upx=False)
